@@ -1,0 +1,39 @@
+KEYFLARE END-USER LICENSE AGREEMENT
+
+Copyright (c) 2026 Volkov-Dev. All rights reserved.
+
+Keyflare is free to use, but it is not open source. By installing or using Keyflare you agree to these terms.
+
+1. What you may do
+   - Download, install and use Keyflare for free on computers you own or control, for personal or work use.
+   - Buy Keyflare Pro to unlock extra features. A Pro license key is for you only.
+
+2. What you may not do
+   - Copy, share, re-upload, sell, rent or redistribute Keyflare, its installers or its files, except by sharing the official download link.
+   - Modify, decompile, disassemble or reverse engineer Keyflare, except where the law allows it.
+   - Remove or get around the Pro license check, or share your Pro license key.
+   - Use the Keyflare name or logo for another product.
+
+3. Ownership
+   Keyflare, its code, design, name and logo belong to Volkov-Dev. This agreement gives you a license to use Keyflare. It does not sell Keyflare to you.
+
+4. Updates
+   Keyflare checks GitHub once a day for a new version (you can turn this off in Settings) and checks Pro license keys with Polar.
+
+5. No warranty
+   Keyflare is provided "as is", without warranty of any kind. Use it at your own risk.
+
+6. Limitation of liability
+   To the extent the law allows, Volkov-Dev is not liable for any damages arising from the use of, or inability to use, Keyflare.
+
+7. Third-party software
+   - OpenRGB (GPL v2) is downloaded from openrgb.org by the installer and runs as a separate program. It is not part of Keyflare and is covered by its own license: https://openrgb.org
+   - Keyflare includes these libraries under their own licenses:
+     CustomTkinter (MIT), Pillow (MIT-CMU), NumPy (BSD), SoundCard (BSD-3-Clause),
+     pynput (LGPL v3), pystray (LGPL v3), Python (PSF License).
+     The LGPL libraries are used unmodified; their source code is available from https://pypi.org.
+
+8. Ending this agreement
+   This license ends automatically if you break these terms. If it ends, you must uninstall Keyflare.
+
+Questions: https://github.com/Volkov-Dev/keyflare
