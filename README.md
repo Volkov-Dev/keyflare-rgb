@@ -74,6 +74,6 @@ Keyflare listens for key presses only to light up the matching key. It never rec
 
 ## License
 
-Keyflare is free to use, but it is not open source. © 2026 Volkov-Dev. All rights reserved. See the [license](LICENSE.txt).
+Keyflare is free to use. © 2026 Volkov-Dev. All rights reserved. See the [license](LICENSE.txt) for the full terms.
 
 Keyflare uses [OpenRGB](https://openrgb.org) (GPLv2) as its lighting engine. OpenRGB is downloaded separately and runs as its own program. Keyflare is not affiliated with ASUS, Corsair, Razer, Logitech or any other brand mentioned here.
