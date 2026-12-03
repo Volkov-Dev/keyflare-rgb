@@ -5,7 +5,7 @@
 <p align="center"><b>One lightweight RGB app for your keyboard. No bloat, no account, no brand lock-in.</b></p>
 
 <p align="center">
-  <a href="https://volkov-dev.github.io/keyflare/](https://volkov-dev.github.io/keyflare/"><b>Website</b></a> ·
+  <a href="https://volkov-dev.github.io/keyflare/"><b>Website</b></a> ·
   <a href="../../releases/latest"><b>Download for free</b></a> ·
   <a href="https://openrgb.org/devices.html">Is my keyboard supported?</a> ·
   <a href="https://ko-fi.com/keyflare">Support on Ko-fi</a>
