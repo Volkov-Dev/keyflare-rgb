@@ -36,4 +36,4 @@ Keyflare is free to use, but it is not open source. By installing or using Keyfl
 8. Ending this agreement
    This license ends automatically if you break these terms. If it ends, you must uninstall Keyflare.
 
-Questions: https://github.com/Volkov-Dev/keyflare
+Questions: https://github.com/Volkov-Dev/keyflare-rgb
