@@ -11,6 +11,8 @@
   <a href="https://ko-fi.com/keyflare">Support on Ko-fi</a>
 </p>
 
+<p align="center"><img src="media/readme-rainbow.gif" alt="Keyflare lighting up a keyboard" width="800"></p>
+
 ---
 
 ## Tired of your keyboard's RGB software?
@@ -24,6 +26,14 @@ Armoury Crate, iCUE, Synapse, G HUB: every brand wants you to install its own he
 - 🔀 **One app for many brands.** Works with hundreds of keyboards from ASUS, Corsair, Razer, Logitech, SteelSeries, HyperX and more, through [OpenRGB](https://openrgb.org).
 - 💸 **Free to use.** No subscription. Pro is a one-time unlock if you want the extras.
 - ✨ **Actually fun.** 16 effects, music-reactive lighting, and keys that light up as you type.
+
+## See it live
+
+Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
+
+| Switch effects live | Lights that follow your game | Keys react as you type (Pro) |
+|:---:|:---:|:---:|
+| <img src="media/readme-live-fire.gif" width="240" alt="Picking the Fire effect and the keyboard turning red"> | <img src="media/readme-music-gaming.gif" width="240" alt="Music effect reacting to a game"> | <img src="media/readme-key-reactions.gif" width="240" alt="Keys lighting up while typing"> |
 
 ## Features
 
