@@ -144,6 +144,9 @@
   .clip p{padding:12px 14px;font-size:14px;color:var(--muted)}
   .clip p b{display:block;color:var(--text);font-size:15px;margin-bottom:2px}
   @media (max-width:900px){.live{grid-template-columns:repeat(2,1fr)}}
+  .setupvid{max-width:400px;margin:0 auto 40px}
+  .setupvid video{display:block;width:100%;aspect-ratio:368/640;object-fit:cover;border-radius:16px;border:1px solid var(--border);background:#000;box-shadow:0 0 50px rgba(92,242,246,.18)}
+  .setupvid p{text-align:center;color:var(--muted);font-size:14px;margin-top:10px}
   @media (max-width:760px){
     nav ul{display:none}
     .navright .gh{display:none}
@@ -269,6 +272,7 @@
   <div class="wrap">
     <h2>All your RGB, one app</h2>
     <p class="sub">Keyflare RGB ULTIMATE lights up your whole setup, not just your keyboard. Pick one look and every device follows, in sync.</p>
+    <div class="setupvid"><video src="media/ultimate-setup.mp4" autoplay muted loop playsinline preload="metadata" aria-label="A keyboard, a PC case and an LED strip changing colour together with Keyflare RGB ULTIMATE"></video><p>Filmed on a real setup: keyboard, PC case and LED strip, all following one effect.</p></div>
     <div class="grid">
       <div class="card"><div class="ic">🖱️</div><h3>Desk gear</h3><p>Mice, headsets, headset stands and mousepads.</p></div>
       <div class="card"><div class="ic">🧩</div><h3>Inside your PC</h3><p>RAM, motherboards and graphics cards.</p></div>
@@ -336,7 +340,7 @@
         <p class="for">Already have Pro? Upgrade for just $5 more.</p>
       </div>
     </div>
-    <p class="fine">Prices are in Canadian dollars, plus tax where it applies. After checkout you get a license key to paste into the app. <b>Not sure about your gear?</b> The free app shows which of your devices ULTIMATE can light up before you pay.</p>
+    <p class="fine">Prices are in US dollars, plus tax where it applies. After checkout you get a license key to paste into the app. <b>Not sure about your gear?</b> The free app shows which of your devices ULTIMATE can light up before you pay.</p>
   </div>
 </section>
 

@@ -35,6 +35,10 @@ Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
 |:---:|:---:|:---:|
 | <img src="media/readme-live-fire.gif" width="240" alt="Picking the Fire effect and the keyboard turning red"> | <img src="media/readme-music-gaming.gif" width="240" alt="Music effect reacting to a game"> | <img src="media/readme-key-reactions.gif" width="240" alt="Keys lighting up while typing"> |
 
+**Your whole setup in sync (ULTIMATE).** Keyboard, PC case and LED strip all follow one effect.
+
+<p align="center"><img src="media/readme-ultimate-setup.gif" width="300" alt="A keyboard, a PC case and an LED strip changing colour together"></p>
+
 ## Pick what fits you
 
 | | **Keyflare RGB**<br>Free, forever | **Pro**<br>US$5, one time | **ULTIMATE**<br>US$10, one time |
@@ -55,7 +59,7 @@ Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
 - **Everything free stays free.** Pro and ULTIMATE are one-time purchases, not subscriptions. They are how you help keep Keyflare RGB going.
 - **ULTIMATE includes everything in Pro.** Already have Pro? Upgrade for just US$5 more.
 - **Not sure about your gear?** The free app's Devices page lists exactly which of your devices ULTIMATE can light up, before you pay.
-- Prices are in Canadian dollars. You buy on the [website](https://volkov-dev.github.io/keyflare-rgb/#pricing) and unlock with a license key in the app.
+- Prices are in US dollars. You buy on the [website](https://volkov-dev.github.io/keyflare-rgb/#pricing) and unlock with a license key in the app.
 
 ## Get started in 2 minutes
 
