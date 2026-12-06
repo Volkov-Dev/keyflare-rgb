@@ -123,6 +123,14 @@ No. There is no sign-in, no telemetry (usage tracking) and no ads.
 **What about network lights?**
 With ULTIMATE, the app talks to the WLED, Hue and Govee lights you add, directly over your own home network. Nothing about them is sent anywhere else.
 
+Full details: [Privacy Policy](https://volkov-dev.github.io/keyflare-rgb/legal.html#privacy) · [Terms](https://volkov-dev.github.io/keyflare-rgb/legal.html#terms) · [Refund Policy](https://volkov-dev.github.io/keyflare-rgb/legal.html#refunds)
+
+## Support
+
+- Email: [keyflarergb.support@gmail.com](mailto:keyflarergb.support@gmail.com)
+- Bugs and effect ideas: [Issues](../../issues) (please don't post your license key)
+- **14-day refund** if Pro or ULTIMATE doesn't work with your supported device and we can't fix it together. [Details](https://volkov-dev.github.io/keyflare-rgb/legal.html#refunds)
+
 ## Help Keyflare RGB grow
 
 - ⭐ **Star this repo.** It helps other people find it.
