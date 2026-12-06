@@ -44,7 +44,7 @@
   .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.5px;color:var(--text);font-size:18px}
   .brand img{width:34px;height:34px;border-radius:8px}
   nav ul{display:flex;gap:26px;list-style:none}
-  nav ul a{color:var(--muted);font-size:15px}
+  nav ul a{color:var(--muted);font-size:15px;white-space:nowrap}
   nav ul a:hover{color:var(--text)}
 
   /* Buttons */
@@ -137,7 +137,7 @@
   .ghband p{color:var(--muted);max-width:560px}
   .ghband .cta{justify-content:flex-start}
   .hero-vid{padding:10px}
-  .hero-vid video{display:block;width:100%;border-radius:12px}
+  .hero-vid video{display:block;width:100%;aspect-ratio:3/1;border-radius:12px}
   .live{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
   .clip{background:var(--panel);border:1px solid var(--border);border-radius:16px;overflow:hidden}
   .clip video{display:block;width:100%;aspect-ratio:478/850;object-fit:cover;background:#000}
@@ -147,6 +147,8 @@
   .setupvid{max-width:400px;margin:0 auto 40px}
   .setupvid video{display:block;width:100%;aspect-ratio:368/640;object-fit:cover;border-radius:16px;border:1px solid var(--border);background:#000;box-shadow:0 0 50px rgba(92,242,246,.18)}
   .setupvid p{text-align:center;color:var(--muted);font-size:14px;margin-top:10px}
+  @media (max-width:1100px){nav ul{gap:16px}nav ul li:last-child{display:none}}
+  @media (max-width:920px){nav ul{display:none}}
   @media (max-width:760px){
     nav ul{display:none}
     .navright .gh{display:none}
@@ -226,10 +228,10 @@
     <h2>See it live</h2>
     <p class="sub">Real keyboards, filmed on a phone. Pick an effect in Keyflare RGB and your lights change instantly.</p>
     <div class="live">
-      <div class="clip"><video src="media/live-fire.mp4" autoplay muted loop playsinline preload="metadata"></video><p><b>Switch effects live</b>Pick Fire and the keys change on the spot.</p></div>
-      <div class="clip"><video src="media/music-gaming.mp4" autoplay muted loop playsinline preload="metadata"></video><p><b>Lights that follow your game</b>Music effects react to whatever your PC is playing.</p></div>
-      <div class="clip"><video src="media/key-reactions.mp4" autoplay muted loop playsinline preload="metadata"></video><p><b>Keys react as you type</b>Pick a color and watch every keypress light up (Pro).</p></div>
-      <div class="clip"><video src="media/live-rainbow-spiral.mp4" autoplay muted loop playsinline preload="metadata"></video><p><b>16 free effects</b>Rainbow Spiral, Ocean, Fire, Matrix and more.</p></div>
+      <div class="clip"><video src="media/live-fire.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Picking the Fire effect and the keyboard turning red"></video><p><b>Switch effects live</b>Pick Fire and the keys change on the spot.</p></div>
+      <div class="clip"><video src="media/music-gaming.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Keyboard lights reacting to the sound of a game"></video><p><b>Lights that follow your game</b>Music effects react to whatever your PC is playing.</p></div>
+      <div class="clip"><video src="media/key-reactions.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Keys lighting up while typing"></video><p><b>Keys react as you type</b>Pick a color and watch every keypress light up (Pro).</p></div>
+      <div class="clip"><video src="media/live-rainbow-spiral.mp4" autoplay muted loop playsinline preload="metadata" aria-label="A keyboard showing the Rainbow Spiral effect"></video><p><b>16 free effects</b>Rainbow Spiral, Ocean, Fire, Matrix and more.</p></div>
     </div>
   </div>
 </section>
@@ -263,7 +265,7 @@
       <div class="card"><div class="ic">✨</div><h3>16 free effects</h3><p>Starry Night, Matrix, Fire, Aurora, Plasma, Rainbow Wave and more, with a live on-screen preview.</p></div>
       <div class="card"><div class="ic">🎵</div><h3>Music-reactive lighting</h3><p>Your lights pulse to whatever your PC is playing. Music Pulse is free; three more music effects come with Pro.</p></div>
       <div class="card"><div class="ic">⌨️</div><h3>Keys that react as you type</h3><p>Ripples, fades and a typing heatmap light up your real keyboard as you press keys (Pro).</p></div>
-      <div class="card"><div class="ic">🗂️</div><h3>Profiles and hotkeys</h3><p>Save unlimited looks, switch with a hotkey. With Pro, switch automatically when a game opens.</p></div>
+      <div class="card"><div class="ic">🗂️</div><h3>Profiles and hotkeys</h3><p>Save unlimited looks, switch with a hotkey. With Pro on Windows, switch automatically when a game opens.</p></div>
     </div>
   </div>
 </section>
@@ -272,7 +274,7 @@
   <div class="wrap">
     <h2>All your RGB, one app</h2>
     <p class="sub">Keyflare RGB ULTIMATE lights up your whole setup, not just your keyboard. Pick one look and every device follows, in sync.</p>
-    <div class="setupvid"><video src="media/ultimate-setup.mp4" autoplay muted loop playsinline preload="metadata" aria-label="A keyboard, a PC case and an LED strip changing colour together with Keyflare RGB ULTIMATE"></video><p>Filmed on a real setup: keyboard, PC case and LED strip, all following one effect.</p></div>
+    <div class="setupvid"><video src="media/ultimate-setup.mp4" autoplay muted loop playsinline preload="metadata" aria-label="A keyboard, a PC case and an LED strip changing color together with Keyflare RGB ULTIMATE"></video><p>Filmed on a real setup: keyboard, PC case and LED strip, all following one effect.</p></div>
     <div class="grid">
       <div class="card"><div class="ic">🖱️</div><h3>Desk gear</h3><p>Mice, headsets, headset stands and mousepads.</p></div>
       <div class="card"><div class="ic">🧩</div><h3>Inside your PC</h3><p>RAM, motherboards and graphics cards.</p></div>
@@ -285,7 +287,7 @@
         <li><b>See it first.</b> The free app's Devices page lists exactly which of your devices ULTIMATE can light up, before you pay.</li>
         <li>It works with hundreds of devices from all major brands, through <a href="https://openrgb.org" target="_blank" rel="noopener">OpenRGB</a>, the free lighting engine inside. No app covers every device ever made, so please check the <a href="https://openrgb.org/devices.html" target="_blank" rel="noopener">official list</a>.</li>
         <li>On Windows, RAM and some motherboards may need <a href="https://pawnio.eu/" target="_blank" rel="noopener">PawnIO</a>, a small free driver (a helper that lets Windows talk to those parts).</li>
-        <li>Hue lights change colour smoothly rather than instantly. That's how Hue bridges work. Hue and Govee lights follow the overall colour of your effect and stay off until you switch them on.</li>
+        <li>Hue lights change color smoothly rather than instantly. That's how Hue bridges work. Hue and Govee lights follow the overall color of your effect and stay off until you switch them on.</li>
         <li>Brand apps like Armoury Crate or iCUE need to be closed, because only one app can control a light at a time.</li>
       </ul>
     </div>
@@ -319,7 +321,7 @@
           <li>Everything in Keyflare RGB</li>
           <li>Key Reactions: Fade, Ripple, Cross, Spread, Heatmap</li>
           <li>Every music effect: Spectrum, Center Bars, Rainbow</li>
-          <li>Auto-switch profiles by game or app</li>
+          <li>Auto-switch profiles by game or app (Windows only)</li>
           <li>No support reminders</li>
         </ul>
         <a class="btn" href="https://buy.polar.sh/polar_cl_rkmAs1R97pXJYFvf5SFfTyWXJXRkNtgbgMLns0mGjyy" target="_blank" rel="noopener">Get Pro</a>
@@ -365,7 +367,7 @@
     <details><summary>Is it an alternative to SignalRGB, iCUE, Armoury Crate or Synapse?</summary><p>For lighting, yes: one small app, many brands, no account and no subscription. Keyflare RGB only does lighting. It doesn't set fan speeds, macros or mouse DPI, and it doesn't mirror your screen or hook into games. If you only kept a brand app for the lights, you can close it.</p></details>
     <details><summary>Does Keyflare RGB record what I type?</summary><p>No. It only notices which key was pressed so it can light it up. It never stores or sends what you type.</p></details>
     <details><summary>Does it go online? Do I need an account?</summary><p>No account, no telemetry (usage tracking), no ads. It goes online only to check a Pro or ULTIMATE license key with Polar, our payment provider, and once a day to look for a new version (you can turn that off in Settings). With ULTIMATE, it also talks to the lights you add, over your own home network.</p></details>
-    <details><summary>Why does Windows warn me during install?</summary><p>Keyflare RGB is from a small independent developer and isn't code-signed yet, so Windows doesn't recognise it. Click More info, then Run anyway. You can scan the download on <a href="https://www.virustotal.com" target="_blank" rel="noopener">VirusTotal</a> first.</p></details>
+    <details><summary>Why does Windows warn me during install?</summary><p>Keyflare RGB is from a small independent developer and isn't code-signed yet, so Windows doesn't recognize it. Click More info, then Run anyway. You can scan the download on <a href="https://www.virustotal.com" target="_blank" rel="noopener">VirusTotal</a> first.</p></details>
     <details><summary>Are Pro and ULTIMATE subscriptions?</summary><p>No. You pay once and it's yours: US$5 for Pro, US$10 for ULTIMATE. Your license key unlocks it in the app.</p></details>
     <details><summary>Can I get a refund?</summary><p>Yes, within 14 days, if Pro or ULTIMATE doesn't work with your supported device and we can't fix it together. Email <a href="mailto:keyflarergb.support@gmail.com">keyflarergb.support@gmail.com</a>. Full details in the <a href="https://volkov-dev.github.io/keyflare-rgb/legal.html#refunds">refund policy</a>.</p></details>
     <details><summary>I already have Pro. How do I get ULTIMATE?</summary><p>You get US$5 off, so ULTIMATE costs you just US$5 more. Open the Pro &amp; ULTIMATE page in the app to find your upgrade code. You'll get a new license key to paste in.</p></details>

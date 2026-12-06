@@ -13,13 +13,13 @@
   body{background:var(--bg);color:var(--text);font:16px/1.7 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
   a{color:var(--cyan);text-decoration:none} a:hover{text-decoration:underline}
   .wrap{max-width:820px;margin:0 auto;padding:0 24px}
-  nav{border-bottom:1px solid var(--border)} nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  nav{border-bottom:1px solid var(--border)} nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
   .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.5px;color:var(--text);font-size:18px}
   .brand img{width:34px;height:34px;border-radius:8px}
   main{padding:48px 0 64px}
   h1{font-size:34px;margin-bottom:6px} .updated{color:var(--muted);margin-bottom:24px}
   .toc{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:16px 20px;margin-bottom:36px}
-  .toc a{margin-right:18px;font-weight:600}
+  .toc a{display:inline-block;margin-right:18px;font-weight:600}
   h2{font-size:24px;margin:40px 0 10px;padding-top:12px;border-top:1px solid var(--border)}
   h3{font-size:17px;margin:20px 0 6px}
   p,ul{margin-bottom:12px} ul{padding-left:22px} li{margin-bottom:6px}
@@ -46,13 +46,13 @@
   <p>When you write, it helps to include your operating system, the device that isn't working and, for purchase questions, the email you used at checkout.</p>
 
   <h2 id="refunds">Refunds</h2>
-  <div class="box"><b>In short:</b> if Keyflare RGB Pro or ULTIMATE doesn't work with your supported device and we can't fix it, you get a full refund within 14 days of purchase.</div>
+  <div class="box"><b>In short:</b> if Keyflare RGB Pro or ULTIMATE doesn't work with your supported device and we can't fix it together, you get a full refund when you ask within 14 days of purchase.</div>
   <h3>When you can get a refund</h3>
   <ul>
     <li>You ask within <b>14 days</b> of your purchase.</li>
     <li>The device you bought it for doesn't work with the paid features. For Pro, that is your keyboard. For ULTIMATE, that is a device the app's Devices page detects, or one on <a href="https://openrgb.org/devices.html">OpenRGB's supported list</a>.</li>
     <li>We try to fix it together first, and it still doesn't work.</li>
-    <li>You were charged twice or by mistake: always refunded in full.</li>
+    <li>Separately, if you were charged twice or by mistake, that is always refunded in full.</li>
   </ul>
   <h3>When refunds aren't given</h3>
   <ul>
@@ -72,7 +72,7 @@
   <p>To light up keys as you type, the app notices which key was pressed. It never stores, logs or sends what you type.</p>
   <h3>When the app goes online</h3>
   <ul>
-    <li><b>License check:</b> if you enter a Pro or ULTIMATE key, the app sends that key to <a href="https://polar.sh">Polar</a> to check it, then again about once a week. Nothing else is sent.</li>
+    <li><b>License check:</b> if you enter a Pro or ULTIMATE key, the app sends that key to <a href="https://polar.sh">Polar</a> to check it, then again about once a week. Nothing else is sent. If you're offline, your paid features keep working.</li>
     <li><b>Update check:</b> once a day, the app asks GitHub if there is a newer version. You can turn this off in Settings.</li>
     <li><b>Network lights (ULTIMATE):</b> the app talks directly to the WLED, Philips Hue and Govee lights you add, over your own home network. Nothing about them leaves your network.</li>
   </ul>
@@ -89,8 +89,9 @@
   <h2 id="terms">Terms of sale and use</h2>
   <ul>
     <li><b>The app.</b> Using Keyflare RGB means you agree to its <a href="https://github.com/Volkov-Dev/keyflare-rgb/blob/main/LICENSE.txt">License Agreement</a>. The free version stays free.</li>
-    <li><b>What you buy.</b> Pro (US$5) and ULTIMATE (US$10) are one-time purchases, not subscriptions. You get a license key for your own personal use. ULTIMATE includes everything in Pro.</li>
+    <li><b>What you buy.</b> Pro (US$5) and ULTIMATE (US$10) are one-time purchases, not subscriptions. You get a license key for your own use. ULTIMATE includes everything in Pro. If you already own Pro, you can upgrade to ULTIMATE for US$5.</li>
     <li><b>Prices.</b> Prices are in US dollars, plus tax where it applies. Polar is the seller of record, and its own terms also apply to the payment.</li>
+    <li><b>Refunds.</b> The <a href="#refunds">refund policy</a> above is part of these terms.</li>
     <li><b>Updates.</b> Paid features you bought keep working in future versions. New features may be added to any tier.</li>
     <li><b>Devices.</b> Keyflare RGB works with the hundreds of devices OpenRGB supports, not every device ever made. Philips Hue and Govee support is in beta, and macOS and Linux versions are in beta.</li>
     <li><b>License keys.</b> Don't share or resell your key. A key used to get around these terms may be turned off.</li>

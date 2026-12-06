@@ -37,7 +37,7 @@ Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
 
 **Your whole setup in sync (ULTIMATE).** Keyboard, PC case and LED strip all follow one effect.
 
-<p align="center"><img src="media/readme-ultimate-setup.gif" width="300" alt="A keyboard, a PC case and an LED strip changing colour together"></p>
+<p align="center"><img src="media/readme-ultimate-setup.gif" width="300" alt="A keyboard, a PC case and an LED strip changing color together"></p>
 
 ## Pick what fits you
 
@@ -49,7 +49,7 @@ Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
 | Tray app, start at login, hotkeys, idle lights-off | ✅ | ✅ | ✅ |
 | **Key Reactions**: Key Fade, Ripple, Cross, Spread, Typing Heatmap | | ✅ | ✅ |
 | **Every music effect**: Spectrum, Center Bars, Music Rainbow | | ✅ | ✅ |
-| **Auto-switch profiles** when a game or app is in front | | ✅ | ✅ |
+| **Auto-switch profiles** when a game or app is in front (Windows only) | | ✅ | ✅ |
 | No support reminders | | ✅ | ✅ |
 | **Your whole setup**: mouse, headset, mousepad, RAM, motherboard, graphics card, fans, coolers, LED strips | | | ✅ |
 | **Lights on your home network**: WLED strips, Philips Hue (beta), Govee (beta) | | | ✅ |
@@ -66,7 +66,7 @@ Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
 1. **Close your old RGB app** (Armoury Crate, iCUE, Synapse, SignalRGB). Only one app can control your lights at a time.
 2. **Download** for your system from [Releases](../../releases/latest):
    - **Windows:** `Keyflare-Setup.exe`. It sets up OpenRGB for you.
-   - **macOS:** `Keyflare-macOS.zip`. Unzip, move to Applications, then right-click > Open the first time.
+   - **macOS:** `Keyflare-macOS.zip`. Unzip, move to Applications, then right-click > Open the first time. On macOS 15 or newer, go to System Settings > Privacy & Security and click Open Anyway instead.
    - **Linux:** `Keyflare-Linux.tar.gz`. Extract and run `./Keyflare`.
 3. **Pick an effect.** That's it.
 
@@ -97,7 +97,7 @@ Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
 - **Tested by the developer:** ASUS ROG Strix Scope II X keyboard. Other devices rely on OpenRGB's support.
 - **RAM or motherboard lights missing on Windows?** They may need [PawnIO](https://pawnio.eu/), a small free driver (a helper that lets Windows talk to those parts).
 - **ARGB strips on a motherboard header** often report no lights until you tell the app how many LEDs the strip has. The Devices page asks you.
-- **Hue lights change colour smoothly, not instantly.** That is how Hue bridges work. Hue and Govee lights follow the overall colour of your effect, and they stay off in the app until you switch them on.
+- **Hue lights change color smoothly, not instantly.** That is how Hue bridges work. Hue and Govee lights follow the overall color of your effect, and they stay off in the app until you switch them on.
 - Per-key effects need a per-key RGB keyboard. Zone-lit keyboards show effects by zone.
 - **Not listed?** Request it on [OpenRGB's issue tracker](https://codeberg.org/OpenRGB/OpenRGB/issues). Once OpenRGB supports it, Keyflare RGB does too.
 
